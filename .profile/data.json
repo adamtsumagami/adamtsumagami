@@ -1,5 +1,5 @@
 {
- "key": "bbf23046",
+ "key": "348758a5",
  "stars": 1,
  "contributions": 201,
  "repos": 9,
@@ -106,9 +106,13 @@
    {
     "c": 2,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
